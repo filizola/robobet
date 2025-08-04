@@ -108,17 +108,6 @@ npm run build
 }
 ```
 
-## 🎯 Próximos Passos
-
-- [ ] 🗄️ Integração com banco de dados (MongoDB/PostgreSQL)
-- [ ] 🔐 Sistema de autenticação de usuários
-- [ ] 📊 Dashboard com estatísticas
-- [ ] 📱 Versão mobile (React Native)
-- [ ] 🧪 Testes unitários e de integração
-- [ ] 🚀 Deploy automatizado (CI/CD)
-- [ ] 📈 Gráficos e relatórios
-- [ ] 🔔 Sistema de notificações
-
 ## 🤝 Contribuição
 
 Contribuições são sempre bem-vindas! Para contribuir:
@@ -145,10 +134,6 @@ Este projeto está sob a licença **MIT**. Veja o arquivo [LICENSE](LICENSE) par
 
 Desenvolvido com ❤️ por **[Euclides Filizola]**
 
-- 🌐 Website: [seu-website.com](https://seu-website.com)
-- 📧 Email: seu-email@exemplo.com
-- 💼 LinkedIn: [seu-linkedin](https://linkedin.com/in/seu-linkedin)
-- 🐙 GitHub: [seu-github](https://github.com/seu-github)
 
 ---
 
